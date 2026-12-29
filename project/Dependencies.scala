@@ -6,7 +6,7 @@ object Dependencies {
 
   val `kind-projector` = "org.typelevel" % "kind-projector" % "0.13.4"
   val `discipline-scalatest` = "org.typelevel" %% "discipline-scalatest" % "2.3.0"
-  val `cats-effect` = "org.typelevel" %% "cats-effect" % "3.7.1"
+  val `cats-effect` = "org.typelevel" %% "cats-effect" % "3.7.2"
 
   object Cats {
     private val version = "2.13.0"
